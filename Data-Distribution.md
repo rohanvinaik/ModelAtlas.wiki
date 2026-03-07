@@ -1,7 +1,4 @@
-# Data Distribution
-
-
-# Data Distribution
+> **How It Works** · Chapter 5 of 5 · Prerequisites: none · ~3 min read
 
 **The semantic network is distributed separately from the code — as a SQLite file attached to GitHub Releases. One download, no running services, no accounts.**
 
@@ -77,7 +74,7 @@ Or incrementally through MCP tools (`hf_build_index`). But the pre-built network
 
 - **Not a streaming service.** The database is a static file. Updates come as new releases, not real-time sync.
 - **Not locked to GitHub.** The HuggingFace dataset provides an alternative distribution channel. The SQLite file is the canonical format regardless of host.
-- **Not large.** ~80MB is smaller than most npm dependency trees. It fits comfortably in memory on any modern machine.
+- **Not large.** ~~80MB is smaller than most npm dependency trees. It fits comfortably in memory on any modern machine.
 
 ---
 

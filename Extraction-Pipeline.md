@@ -1,7 +1,4 @@
-# Extraction Pipeline
-
-
-# Extraction Pipeline
+> **How It Works** · Chapter 3 of 5 · Prerequisites: [System Overview](System-Overview) · ~5 min read
 
 **The semantic network is built by a multi-tier pipeline that progresses from cheap deterministic rules to expensive LLM classification, with each tier auditing the one before it. The result: 19K models classified across 8 dimensions, with provenance tracking on every decision.**
 

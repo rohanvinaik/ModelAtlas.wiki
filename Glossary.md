@@ -1,7 +1,4 @@
-# Glossary
-
-
-# Glossary
+> **Reference** · Chapter 1 of 2 · Prerequisites: none · ~3 min read
 
 **Canonical definitions for ModelAtlas concepts. Every term is defined once here; other pages link back rather than re-explain.**
 

@@ -1,7 +1,4 @@
-# Query Examples
-
-
-# Query Examples
+> **Getting Value Fast** · Chapter 2 of 2 · Prerequisites: [Getting Started](Getting-Started) · ~4 min read
 
 **A cookbook of questions ModelAtlas can answer that HuggingFace cannot — and the structural reasons why.**
 

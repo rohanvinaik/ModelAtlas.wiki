@@ -1,7 +1,4 @@
-# Data Model
-
-
-# Data Model
+> **How It Works** · Chapter 4 of 5 · Prerequisites: [System Overview](System-Overview) · ~4 min read
 
 **Six tables, eight [banks](Glossary#bank), ~170 [anchors](Glossary#anchor), and a flat metadata overflow. Everything queryable. Everything with provenance.**
 
@@ -85,7 +82,7 @@ The bidirectional anchor index is critical — "what models share this anchor?" 
 | Model-anchor links | 128,000+ |
 | Model-to-model links | ~2,000 |
 | Metadata entries | ~60,000 |
-| Database size | ~80 MB |
+| Database size | ~80MB |
 
 The entire semantic network fits in a single SQLite file. No external services at query time.
 

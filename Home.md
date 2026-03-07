@@ -1,8 +1,3 @@
-# Home
-
-
-# ModelAtlas
-
 **By reading this wiki, you will understand why model discovery is a navigation problem — and how ModelAtlas solves it with signed hierarchies and anchor-based similarity. No embeddings, no GPU at query time. Just integers and set intersections.**
 
 ---

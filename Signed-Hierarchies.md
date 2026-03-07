@@ -1,7 +1,4 @@
-# Signed Hierarchies
-
-
-# Signed Hierarchies
+> **Why It Is Designed This Way** · Chapter 2 of 4 · Prerequisites: [The Gap](The-Gap) · ~4 min read
 
 **The core model: every ML model has a position along eight independent dimensions, with signed distance from a zero point placed at what most people are looking for. "Small" is not a category — it's a direction.**
 

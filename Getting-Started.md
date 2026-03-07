@@ -1,7 +1,4 @@
-# Getting Started
-
-
-# Getting Started
+> **Getting Value Fast** · Chapter 1 of 2 · Prerequisites: none · ~2 min read
 
 **In five minutes you will have a navigable semantic network of 19K+ ML models running locally, queryable through any MCP-compatible client.**
 
@@ -25,7 +22,7 @@ uv sync
 
 ## Download the Pre-Built Network
 
-The semantic network is a ~80MB SQLite file distributed via [GitHub Releases](https://github.com/rohanvinaik/ModelAtlas/releases):
+The semantic network is a ~~80MB SQLite file distributed via [GitHub Releases](https://github.com/rohanvinaik/ModelAtlas/releases):
 
 ```bash
 mkdir -p ~/.cache/model-atlas

@@ -1,7 +1,4 @@
-# Query Engine
-
-
-# Query Engine
+> **How It Works** · Chapter 2 of 5 · Prerequisites: [System Overview](System-Overview) · ~4 min read
 
 **`navigate_models` scores the entire model space with three multiplicative signals — bank alignment, anchor relevance, and seed similarity — using four indexed SQL queries. Every score traces back to named components. Nothing is a black box.**
 

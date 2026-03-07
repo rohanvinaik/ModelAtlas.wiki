@@ -1,7 +1,4 @@
-# The Gap
-
-
-# The Gap
+> **Why It Is Designed This Way** · Chapter 1 of 4 · Prerequisites: none · ~3 min read
 
 **HuggingFace Hub knows that a model has 42,000 likes and uses the `transformers` library. It does not know that this model is an instruction-tuned derivative of a base model in the Llama family, supports tool-calling, sits in the mainstream efficiency range, and has 47 quantized variants. That information exists — but it's not queryable.**
 

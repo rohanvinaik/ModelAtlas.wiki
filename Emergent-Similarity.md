@@ -1,7 +1,4 @@
-# Emergent Similarity
-
-
-# Emergent Similarity
+> **Why It Is Designed This Way** · Chapter 3 of 4 · Prerequisites: [Signed Hierarchies](Signed-Hierarchies) · ~4 min read
 
 **Two models sharing 15 [anchors](Glossary#anchor) are semantically related without an explicit edge between them. Similarity is not stored — it emerges from vocabulary overlap. Every similarity score traces back to specific shared labels. Nothing is an opaque embedding.**
 

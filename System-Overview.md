@@ -1,7 +1,4 @@
-# System Overview
-
-
-# System Overview
+> **How It Works** · Chapter 1 of 5 · Prerequisites: none · ~4 min read
 
 **The 30-second architecture: an MCP server that exposes a SQLite semantic network to LLMs. The LLM decomposes questions into coordinates and anchors. ModelAtlas does arithmetic and set intersections. Neither is smart alone, but the system is.**
 
@@ -87,7 +84,7 @@ model_links            ~2K   explicit relationships (fine_tuned_from, etc.)
 model_metadata         ~60K  key-value pairs (summaries, scores, hashes)
 ```
 
-The database is ~80MB. No external services required at query time. The entire semantic network is local.
+The database is ~~80MB. No external services required at query time. The entire semantic network is local.
 
 ---
 

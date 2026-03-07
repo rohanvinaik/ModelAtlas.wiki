@@ -1,7 +1,4 @@
-# Navigation Geometry
-
-
-# Navigation Geometry
+> **Why It Is Designed This Way** · Chapter 4 of 4 · Prerequisites: [Emergent Similarity](Emergent-Similarity) · ~4 min read
 
 **Model discovery is not a search problem. It's a navigation problem. The difference: search finds things that match a description. Navigation finds things that are *in a direction* from where you are.**
 
